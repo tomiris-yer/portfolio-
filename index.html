@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tomiris Yerzatkhan | Data Science Portfolio</title>
+<meta name="description" content="Portfolio of Tomiris Yerzatkhan: data analysis, statistics and machine learning projects in Python.">
+<style>
+:root{
+  --bg:#faf7f3; --surface:#ffffff; --ink:#241a14; --muted:#6b5d54; --line:#e6ddd3;
+  --accent:#8c5e3c; --accent-ink:#ffffff; --accent-soft:#f1e6da;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#17120f; --surface:#211a15; --ink:#f2ebe4; --muted:#b3a69b; --line:#3a2f27;
+        --accent:#d6a273; --accent-ink:#17120f; --accent-soft:#33261c;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  padding-inline:max(16px,env(safe-area-inset-left))}
+a{color:var(--accent);font-weight:600}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:space-between;align-items:center;padding:20px 0}
+nav .brand{font-weight:700;color:var(--ink);text-decoration:none}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;color:var(--muted);font-weight:600;font-size:15px}
+nav ul a:hover{color:var(--accent)}
+.hero{padding:56px 0 40px}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:10px 0 18px;letter-spacing:-.02em}
+.lead{font-size:clamp(18px,2.4vw,21px);color:var(--muted);max-width:60ch;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:16px;
+  background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(24px,3.4vw,32px);margin:0 0 22px;letter-spacing:-.01em}
+p{margin:0 0 14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:22px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.stat b{display:block;font-size:30px;line-height:1.1;color:var(--accent)}
+.stat span{font-size:14px;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.skillbox{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.skillbox h3{margin:0 0 10px;font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.tags li{background:var(--accent-soft);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:26px}
+.proj .body{padding:24px 26px}
+.proj h3{font-size:22px;margin:0 0 6px;line-height:1.25}
+.meta{font-size:14px;color:var(--muted);margin-bottom:12px}
+.proj img{display:block;width:100%;height:auto;background:#fff;border-top:1px solid var(--line)}
+.caption{font-size:13px;color:var(--muted);padding:8px 26px 18px}
+details{border-top:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--accent);font-size:22px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details dl{margin:14px 0 4px}
+details dt{font-weight:700;color:var(--accent);font-size:14px;text-transform:uppercase;letter-spacing:.06em;margin-top:12px}
+details dd{margin:2px 0 0}
+.links{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:14px}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{padding:0 0 14px 20px;border-left:3px solid var(--accent-soft);position:relative}
+.timeline li::before{content:"";position:absolute;left:-8px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--accent)}
+footer{padding:36px 0 56px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+@media (max-width:560px){.proj .body{padding:20px 18px}.caption{padding:8px 18px 16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav aria-label="Main">
+  <a class="brand" href="#top">Tomiris Yerzatkhan</a>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#learning">Learning</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="top">
+  <div class="eyebrow">Data Science &amp; Statistics</div>
+  <h1>I turn messy data into clear answers.</h1>
+  <p class="lead">Data science student working in Python. I collect and clean real data, test ideas with statistics and build simple, honest models, and I explain the results in plain language.</p>
+  <div class="btns">
+    <a class="btn" href="#projects">See my projects</a>
+    <a class="btn ghost" href="https://github.com/tomiris-yer" target="_blank" rel="noopener">GitHub profile</a>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About me</h2>
+  <p>I am a student of data science and statistics. I enjoy questions that start with a doubt, for example "does studying more really lead to better grades?" or "what makes a book popular?", and then checking the answer with data instead of opinion.</p>
+  <p>In my projects I have scraped data from websites and APIs, cleaned it, run statistical tests and regressions, built machine learning models for text and made dashboards. I care most about reporting results honestly, including when a model turns out not to be better than a simple guess.</p>
+  <div class="stats">
+    <div class="stat"><b>3</b><span>complete projects</span></div>
+    <div class="stat"><b>18,000+</b><span>rows of data analysed</span></div>
+    <div class="stat"><b>3</b><span>kinds of data: tables, text, time series</span></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skillbox"><h3>Programming &amp; data</h3>
+      <ul class="tags"><li>Python</li><li>pandas</li><li>NumPy</li><li>Jupyter</li><li>Web scraping</li><li>Git &amp; GitHub</li></ul></div>
+    <div class="skillbox"><h3>Statistics</h3>
+      <ul class="tags"><li>Hypothesis tests</li><li>ANOVA</li><li>Chi-square</li><li>Logistic regression</li><li>statsmodels</li><li>Time series (ARIMA)</li></ul></div>
+    <div class="skillbox"><h3>Machine learning</h3>
+      <ul class="tags"><li>scikit-learn</li><li>K-Means clustering</li><li>Neural network (MLP)</li><li>Text analysis (TF-IDF)</li><li>Model tuning</li></ul></div>
+    <div class="skillbox"><h3>Visualization &amp; apps</h3>
+      <ul class="tags"><li>matplotlib</li><li>seaborn</li><li>Plotly</li><li>Streamlit</li><li>Power BI</li></ul></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <!-- Project 1 -->
+  <article class="proj">
+    <div class="body">
+      <h3>What makes a book popular? Open Library analysis</h3>
+      <div class="meta">Team project (SDS 106) with Elmira Zhalgaskali, Dilnaz Asangali, Akslu Myrzagali &middot; Python, pandas, scipy, scikit-learn, Streamlit</div>
+      <p>I analysed 7,231 books from the Open Library API to find out whether rating, length, age or translation makes a book popular. Translation is what counts: books available in many languages get about four times more reader activity.</p>
+      <details>
+        <summary>Read the full summary</summary>
+        <dl>
+          <dt>Question</dt><dd>What makes a book popular on Open Library: its rating, length, age, or number of languages?</dd>
+          <dt>Data</dt><dd>Open Library public API. One row is one book: 7,231 books, 25 subjects. 42% of books have no ratings, so rating results use only the 4,221 rated books.</dd>
+          <dt>Method</dt><dd>Data cleaning and new features, five hypothesis tests (Welch's t-test), 12+ charts, K-Means clustering, text analysis and a Streamlit dashboard.</dd>
+          <dt>Main result</dt><dd>Reach depends on translation and length, not on rating or age. Books in many languages average 347 reader actions vs 89. Ratings barely change with length or age (about 0.1 points out of 5).</dd>
+          <dt>What I learned</dt><dd>Missing values must be checked before drawing conclusions: our first version counted unrated books as 0, which gave wrong averages until we found and fixed it.</dd>
+        </dl>
+      </details>
+      <div class="links"><a href="https://github.com/tomiris-yer/pentagonshiki-open-library" target="_blank" rel="noopener">Code and data on GitHub</a></div>
+    </div>
+    <img src="assets/pentagonshiki.png" alt="Bar chart: average engagement score rises with the number of languages a book is available in, from 90 for one language to 425 for four or more." width="1050" height="630">
+    <p class="caption">Books available in more languages get more reader activity.</p>
+  </article>
+
+  <!-- Project 2 -->
+  <article class="proj">
+    <div class="body">
+      <h3>Russian-language book market: can a description predict the genre?</h3>
+      <div class="meta">Team project (SDS 106) with Tomiris Bakyt, Aizere Dauletbayeva, Lailya Mukhambetova &middot; Python, scikit-learn, statsmodels, Power BI</div>
+      <p>I worked on a catalogue of 10,192 books from loveread.ec. A neural network guesses the genre from the description with 89% accuracy. <strong>My part: the interactive Power BI dashboard</strong> that lets readers explore genres, eras, authors and publishers.</p>
+      <details>
+        <summary>Read the full summary</summary>
+        <dl>
+          <dt>Question</dt><dd>How is the catalogue built (genres, length, age, publishers), and can a computer guess a book's genre from its description?</dd>
+          <dt>Data</dt><dd>loveread.ec, collected with our own scraper. One row is one book: 10,192 books after removing duplicates, 11 columns, text in Russian.</dd>
+          <dt>Method</dt><dd>Cleaning and new features, t-test, z-test, chi-square, ANOVA, ARIMA forecast of page counts, TF-IDF text features with logistic regression and a neural network on 4,342 books in 4 genre groups.</dd>
+          <dt>Main result</dt><dd>The standard neural network picks the right genre for 89% of unseen books, logistic regression for 85%, while guessing the biggest genre gives 36.5%. Tuning did not help (87%). Fantasy books are significantly longer than other genres.</dd>
+          <dt>What I learned</dt><dd>How to clean Russian-language text data, and that careful tuning does not always beat a good default.</dd>
+        </dl>
+      </details>
+      <div class="links"><a href="https://github.com/tomiris-yer/bookworm-loveread-analysis" target="_blank" rel="noopener">Code and data on GitHub</a></div>
+    </div>
+    <img src="assets/bookworm-dashboard.png" alt="Power BI dashboard with four key numbers, a treemap of average pages by year, donut charts of books by era and size, and a bar chart of average pages by genre." width="1183" height="676">
+    <p class="caption">My Power BI dashboard: catalogue overview with filters by title, author and publisher.</p>
+    <img src="assets/bookworm-model.png" alt="Bar chart of genre prediction accuracy: logistic regression 85%, neural network 89%, tuned neural network 87%, guessing the biggest genre 36.5%." width="1125" height="660">
+    <p class="caption">Accuracy of genre prediction on 869 books the models had not seen.</p>
+  </article>
+
+  <!-- Project 3 -->
+  <article class="proj">
+    <div class="body">
+      <h3>Do students who study more pass more often? Logistic regression</h3>
+      <div class="meta">Mini-project (SDS 307) &middot; Python, statsmodels, pandas</div>
+      <p>Using records of 649 students, I modelled the chance of passing with logistic regression. Past failures matter most, more study time helps, but the model is barely better than guessing that everyone passes.</p>
+      <details>
+        <summary>Read the full summary</summary>
+        <dl>
+          <dt>Question</dt><dd>Do students who study more and have failed less before pass their class more often?</dd>
+          <dt>Data</dt><dd>UCI "Student Performance" (Portuguese class). One row is one student: 649 students, no missing values. "Pass" means a final grade of 10 or more out of 20: 85% pass.</dd>
+          <dt>Method</dt><dd>Logistic regression with study time alone, then with four variables; odds ratios; classification at thresholds 0.5 and 0.2 compared with the rule "everyone passes".</dd>
+          <dt>Main result</dt><dd>Each extra past failure cuts the odds of passing to about 0.31 times; each study level raises them 1.64 times. Absences and going out are not significant. The model is right 85.5% of the time vs 84.6% for "everyone passes", and finds only 17 of 100 failing students.</dd>
+          <dt>What I learned</dt><dd>A significant effect is not a useful prediction. With 85% passing, accuracy is misleading, so a model must be compared with the simplest rule.</dd>
+        </dl>
+      </details>
+      <div class="links"><a href="https://github.com/tomiris-yer/student-performance-logistic" target="_blank" rel="noopener">Code and data on GitHub</a></div>
+    </div>
+    <img src="assets/student-logit.png" alt="Left: box plots of weekly study time for students who failed and passed. Right: bar chart showing the share of students who pass rising from about 77% to 94% as study time goes from level 1 to level 4." width="1650" height="600">
+    <p class="caption">The more weekly study time, the larger the share of students who pass (1 = under 2 hours, 4 = over 10 hours).</p>
+  </article>
+</section>
+
+<section id="learning">
+  <h2>Learning &amp; experience</h2>
+  <ul class="timeline">
+    <li><strong>SDS 307 Modern Regression Analysis</strong><br>Linear and logistic regression, model checking, odds ratios.</li>
+    <li><strong>SDS 106 group data project</strong><br>From data collection to dashboard: scraping, cleaning, statistics and machine learning in a team of four.</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>I am happy to talk about data projects, internships and ideas.</p>
+  <p><a href="https://github.com/tomiris-yer" target="_blank" rel="noopener">github.com/tomiris-yer</a></p>
+</section>
+
+<footer>&copy; 2026 Tomiris Yerzatkhan. All projects are my own work or team work as credited.</footer>
+</div>
+</body>
+</html>
