@@ -98,9 +98,9 @@ footer{padding:36px 0 56px;border-top:1px solid var(--line);color:var(--muted);f
   <p>I want to grow especially in business intelligence: building clear, interactive dashboards in Power BI that help people make decisions from data. The Power BI dashboard in my book catalogue project (Bookworm) is my first work in this direction, and I am still developing my skills.</p>
   <p>In my projects I have scraped data from websites and APIs, cleaned it, run statistical tests and regressions, built machine learning models for text and made dashboards. I care most about reporting results honestly, including when a model turns out not to be better than a simple guess.</p>
   <div class="stats">
-    <div class="stat"><b>3</b><span>complete projects</span></div>
-    <div class="stat"><b>18,000+</b><span>rows of data analysed</span></div>
-    <div class="stat"><b>3</b><span>kinds of data: tables, text, time series</span></div>
+    <div class="stat"><b>4</b><span>complete projects</span></div>
+    <div class="stat"><b>20,000+</b><span>rows of data analysed</span></div>
+    <div class="stat"><b>4</b><span>kinds of work: analysis, text, regression, databases</span></div>
   </div>
 </section>
 
@@ -108,7 +108,7 @@ footer{padding:36px 0 56px;border-top:1px solid var(--line);color:var(--muted);f
   <h2>Skills</h2>
   <div class="skills">
     <div class="skillbox"><h3>Programming &amp; data</h3>
-      <ul class="tags"><li>Python</li><li>pandas</li><li>NumPy</li><li>Jupyter</li><li>Web scraping</li><li>Git &amp; GitHub</li></ul></div>
+      <ul class="tags"><li>Python</li><li>pandas</li><li>NumPy</li><li>Jupyter</li><li>Web scraping</li><li>SQL (SQLite)</li><li>Database design</li><li>Git &amp; GitHub</li></ul></div>
     <div class="skillbox"><h3>Statistics</h3>
       <ul class="tags"><li>Hypothesis tests</li><li>ANOVA</li><li>Chi-square</li><li>Logistic regression</li><li>statsmodels</li><li>Time series (ARIMA)</li></ul></div>
     <div class="skillbox"><h3>Machine learning</h3>
@@ -187,6 +187,28 @@ footer{padding:36px 0 56px;border-top:1px solid var(--line);color:var(--muted);f
     </div>
     <img src="assets/student-logit.png" alt="Left: box plots of weekly study time for students who failed and passed. Right: bar chart showing the share of students who pass rising from about 77% to 94% as study time goes from level 1 to level 4." width="1650" height="600">
     <p class="caption">The more weekly study time, the larger the share of students who pass (1 = under 2 hours, 4 = over 10 hours).</p>
+  </article>
+
+  <!-- Project 4 -->
+  <article class="proj">
+    <div class="body">
+      <h3>CS:GO esports database in SQL</h3>
+      <div class="meta">Team project (Database Management Systems) with Yergali Mederbay, Akniyet Baubek, Aidarbek Mukhammedgali &middot; SQL, SQLite, ER modelling</div>
+      <p>We designed a relational database for professional CS:GO esports with 17 linked tables and 2,163 rows (players, teams, organizations, sponsors, tournaments, matches and results), and wrote 54 SQL queries to answer questions about it.</p>
+      <details>
+        <summary>Read the full summary</summary>
+        <dl>
+          <dt>Question</dt><dd>How can the world of professional CS:GO esports be stored in a clean relational database, and can SQL answer real questions about it, such as which team has the best average player rating?</dd>
+          <dt>Data</dt><dd>17 tables and 2,163 rows: 171 players, 120 teams, 100 organizations, 100 tournaments, 98 matches, 142 player match statistics, 170 prizes and 213 sponsorship contracts. One row is one entity of its table.</dd>
+          <dt>Method</dt><dd>Entity-relationship diagram, conversion to tables with primary keys, foreign keys and CHECK rules, a normalization check (1NF, 2NF, 3NF), and 54 queries: joins, GROUP BY and HAVING, subqueries.</dd>
+          <dt>Main result</dt><dd>The database is consistent: every foreign key is valid and all 54 queries run. Examples: s1mple has the highest career earnings (890,000 USD), Northern Europe has the most players (43), and donk has the best average match rating (1.37).</dd>
+          <dt>What I learned</dt><dd>How to turn a real-world domain into a normalized database, why keys and CHECK rules prevent wrong data, and how to write more complex SQL.</dd>
+        </dl>
+      </details>
+      <div class="links"><a href="https://github.com/tomiris-yer/csgo-esports-database" target="_blank" rel="noopener">Code and data on GitHub</a></div>
+    </div>
+    <img src="assets/csgo-erd.png" alt="Entity-relationship diagram of the CS:GO database with tables for regions, countries, organizations, teams, players, staff, sponsors, tournaments, matches, maps, statistics and prizes." width="2761" height="1751">
+    <p class="caption">Entity-relationship diagram of the database.</p>
   </article>
 </section>
 
